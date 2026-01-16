@@ -1,8 +1,6 @@
 # Sales Performance Analysis Using Power BI
 ## Executive Summary
-This project analyses retail sales performance using transactional order data to uncover revenue, profit, and customer purchasing patterns. 
-By integrating and modelling raw Excel datasets in Power BI, the analysis identifies key profit drivers across product categories, payment methods, and regions. 
-The final dashboard provides clear, actionable insights to support data-driven decision-making in sales and operations.
+Sales performance at this retail business shows significant variation across products, customers, payment methods, and quarters. To better understand what is driving revenue and profit volatility, I used Power BI to build an interactive sales dashboard that allows stakeholders to analyze performance at both an overall and quarterly level. I created a dynamic dashboard that tracks sales, profit, and quantity across categories, sub-categories, customers, payment modes, and quarters.
 ## Business Problem
 Retail businesses need to understand what drives sales and profitability in order to optimise product mix, payment options, and regional strategies.
 The key questions addressed in this project are:
