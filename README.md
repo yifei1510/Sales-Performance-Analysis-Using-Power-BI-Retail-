@@ -10,9 +10,13 @@ The key outcome of this project is identifying why Quarter 3 generated negative 
 
 Stakeholders initially relied on high-level sales totals to evaluate performance. However, this approach failed to answer critical business questions:
 •	Are stable sales volumes translating into healthy profit?
+
 •	Which quarters pose the highest financial risk?
+
 •	Are losses driven by seasonality, product mix, or customer behaviour?
+
 •	How early can profit issues be detected?
+
 Without quarterly and monthly breakdowns, periods of financial underperformance—such as Quarter 3—could go unnoticed until year-end.
 
 ## Data Overview
