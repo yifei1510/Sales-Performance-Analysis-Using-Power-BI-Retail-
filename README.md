@@ -103,3 +103,54 @@ Orders Dataset
 	Qtr4: Profitability rebounds sharply, led by Clothing and Electronics
 
 <img width="940" height="520" alt="image" src="https://github.com/user-attachments/assets/4746c5e9-2fb8-4cf3-8920-a8ac884ecc92" />
+
+### Qtr3 Deep Dive: Negative Profit Analysis
+
+	Q3 stands out as the most critical period:
+	
+		Total profit for the quarter is negative
+		
+		Two out of three months (July and September) generated losses
+		<img width="694" height="357" alt="image" src="https://github.com/user-attachments/assets/1d151cb0-e2d9-450e-bacf-b387cabb5de4" />
+
+		Sales volume remained comparable to other quarters
+
+		<img width="693" height="354" alt="image" src="https://github.com/user-attachments/assets/9a7d64f0-3723-4e70-888d-8bdf512027cc" />
+
+
+	This indicates that the issue is not demand-related, but instead driven by:
+	
+		Unfavorable product mix
+		
+		Reduced margins
+		
+		Possible discounting or cost increases
+		
+		Ineffective seasonal strategy
+		
+	This quarter highlights a classic business risk: revenue stability masking profitability problems.
+
+### Product & Category Insights
+
+	•	Electronics dominates profitability in Q1 but underperforms in Q3
+	
+	•	Furniture becomes the primary profit driver during weaker periods
+	
+	•	Sub-category performance varies significantly by quarter, indicating strong seasonality
+
+### Customer & Payment Method Insights
+
+	•	Revenue is spread across multiple customers, but profit quality varies by quarter
+	
+	•	Payment method distribution shifts slightly across periods but does not offset margin loss in Q3
+
+## Business Recommendations
+	Based on this analysis, I recommend:
+		•	Quarterly profit reviews, not just annual or revenue-based reporting
+		
+		•	Early monthly monitoring to detect loss trends before they impact the full quarter
+	
+		•	Seasonal product strategy adjustments, particularly ahead of Q3
+		
+		•	Margin-focused decision-making, ensuring high sales volume aligns with profitability
+
