@@ -53,12 +53,14 @@ Orders Dataset
 ### Data Preparation
 
   •	Cleaned and validated sales data using Power BI (Power Query)
+  
   •	Ensured consistent logic across Quantity, Amount, and Profit fields
+  
   •	Created reusable DAX measures for core KPIs
 
 ### Data Model
 
-  •	Built a structured data model to support slicing by:
+  Built a structured data model to support slicing by:
       Quarter
       Month
       Category & Sub-Category
@@ -68,7 +70,7 @@ Orders Dataset
 
  ###    Dashboard Development
 
-   •	Designed an interactive Power BI dashboard featuring:
+   Designed an interactive Power BI dashboard featuring:
    
           KPI cards (Quantity, Profit, Amount)
           Quarterly slicers (Qtr1 – Qtr4)
