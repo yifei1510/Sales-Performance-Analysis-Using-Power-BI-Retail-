@@ -111,11 +111,11 @@ Orders Dataset
 		Total profit for the quarter is negative
 		
 		Two out of three months (July and September) generated losses
-		<img width="694" height="357" alt="image" src="https://github.com/user-attachments/assets/1d151cb0-e2d9-450e-bacf-b387cabb5de4" />
+<img width="694" height="357" alt="image" src="https://github.com/user-attachments/assets/1d151cb0-e2d9-450e-bacf-b387cabb5de4" />
 
 		Sales volume remained comparable to other quarters
 
-		<img width="693" height="354" alt="image" src="https://github.com/user-attachments/assets/9a7d64f0-3723-4e70-888d-8bdf512027cc" />
+<img width="693" height="354" alt="image" src="https://github.com/user-attachments/assets/9a7d64f0-3723-4e70-888d-8bdf512027cc" />
 
 
 	This indicates that the issue is not demand-related, but instead driven by:
