@@ -81,4 +81,25 @@ Orders Dataset
 
   <img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/0275dd6a-1a32-4288-a4a5-fd6610576f31" />
 
+## Key Insights
 
+### Quarterly Performance Overview
+
+	Qtr1: Strong and consistent profitability driven by Electronics and high-performing sub-categories
+
+<img width="940" height="524" alt="image" src="https://github.com/user-attachments/assets/862d5348-6114-419c-b1a4-4be9df8ba8ff" />
+
+
+	Qtr2: Profit volatility emerges, with a sharp loss in May offsetting gains in other months
+
+  <img width="940" height="526" alt="image" src="https://github.com/user-attachments/assets/d4de9b96-5a80-4fae-9ee7-b1189998a78a" />
+
+
+	Qtr3: ⚠️ Net negative profit despite stable sales volume
+
+  <img width="940" height="522" alt="image" src="https://github.com/user-attachments/assets/c1b9ba18-376e-4302-bc05-9a143973d7e0" />
+
+
+	Qtr4: Profitability rebounds sharply, led by Clothing and Electronics
+
+<img width="940" height="520" alt="image" src="https://github.com/user-attachments/assets/4746c5e9-2fb8-4cf3-8920-a8ac884ecc92" />
