@@ -154,3 +154,29 @@ Orders Dataset
 		
 		•	Margin-focused decision-making, ensuring high sales volume aligns with profitability
 
+## Business Impact
+
+	This dashboard enables stakeholders to:
+	
+		•	Detect loss-making periods earlier
+		
+	    •	Understand the difference between revenue performance and profit health
+		
+	    •	Reduce financial risk through better seasonal planning
+		
+	    •	Make data-driven adjustments to product and pricing strategies
+
+	
+	The project demonstrates how interactive BI reporting can uncover hidden business risks that static summaries often miss.
+
+## Next Steps
+
+	Potential future enhancements include:
+	
+		•	Profit margin and cost analysis
+		
+		•	Quarter-over-quarter (QoQ) trend tracking
+		
+		•	Product-level discount impact analysis
+		
+		•	Sales and profit forecasting
