@@ -1,6 +1,11 @@
-# Sales Performance Analysis Using Power BI
+# Sales Performance & Quarterly Profit Analysis (Power BI)
 ## Executive Summary
-Sales performance at this retail business shows significant variation across products, customers, payment methods, and quarters. To better understand what is driving revenue and profit volatility, I used Power BI to build an interactive sales dashboard that allows stakeholders to analyze performance at both an overall and quarterly level. I created a dynamic dashboard that tracks sales, profit, and quantity across categories, sub-categories, customers, payment modes, and quarters.
+This project analyses retail sales performance using Power BI, with a strong focus on quarterly profitability and structural business risk.
+
+While overall sales volume remains relatively stable throughout the year, this analysis reveals significant profit volatility across quarters, including a net loss in Quarter 3. By breaking performance down by month, category, sub-category, customer, and payment method, the dashboard highlights how revenue alone can be misleading without understanding profit drivers.
+
+The key outcome of this project is identifying why Quarter 3 generated negative profit despite consistent sales volume, and how profitability recovered in Quarter 4.
+
 ## Business Problem
 Retail businesses need to understand what drives sales and profitability in order to optimise product mix, payment options, and regional strategies.
 The key questions addressed in this project are:
